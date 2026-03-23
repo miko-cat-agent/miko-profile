@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" width="280" height="320" id="miko-avatar">
+  <!-- Body -->
+  <ellipse cx="140" cy="230" rx="70" ry="75" fill="#FF8C42"/>
+
+  <!-- Tail -->
+  <path d="M 200 280 Q 250 240 245 200 Q 240 165 220 170 Q 200 175 205 200 Q 210 230 190 260 Z" fill="#E8651A"/>
+  <path d="M 202 278 Q 248 242 243 202 Q 238 168 220 172 Q 205 177 207 200 Q 213 232 192 262 Z" fill="#FF8C42"/>
+
+  <!-- Chest/belly fur -->
+  <ellipse cx="140" cy="250" rx="42" ry="50" fill="#FFD166" opacity="0.6"/>
+
+  <!-- Neck -->
+  <ellipse cx="140" cy="175" rx="38" ry="22" fill="#FF8C42"/>
+
+  <!-- Head -->
+  <ellipse cx="140" cy="130" rx="62" ry="58" fill="#FF8C42"/>
+
+  <!-- Left ear outer -->
+  <polygon points="85,85 70,40 108,72" fill="#FF8C42"/>
+  <!-- Left ear inner -->
+  <polygon points="88,80 76,50 104,72" fill="#FFB347"/>
+
+  <!-- Right ear outer -->
+  <polygon points="195,85 210,40 172,72" fill="#FF8C42"/>
+  <!-- Right ear inner -->
+  <polygon points="192,80 204,50 176,72" fill="#FFB347"/>
+
+  <!-- Face fur markings (stripes on forehead) -->
+  <path d="M 125 90 Q 140 85 155 90" stroke="#E8651A" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M 120 98 Q 140 92 160 98" stroke="#E8651A" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Left eye white -->
+  <ellipse cx="115" cy="128" rx="18" ry="17" fill="white"/>
+  <!-- Right eye white -->
+  <ellipse cx="165" cy="128" rx="18" ry="17" fill="white"/>
+
+  <!-- Left iris -->
+  <ellipse id="miko-iris-left" cx="115" cy="128" rx="12" ry="13" fill="#FFD166"/>
+  <!-- Right iris -->
+  <ellipse id="miko-iris-right" cx="165" cy="128" rx="12" ry="13" fill="#FFD166"/>
+
+  <!-- Left pupil -->
+  <ellipse id="miko-pupil-left" cx="115" cy="128" rx="5" ry="9" fill="#2D1B0E"/>
+  <!-- Right pupil -->
+  <ellipse id="miko-pupil-right" cx="165" cy="128" rx="5" ry="9" fill="#2D1B0E"/>
+
+  <!-- Eye shine left -->
+  <ellipse cx="110" cy="123" rx="2.5" ry="2.5" fill="white" opacity="0.9"/>
+  <!-- Eye shine right -->
+  <ellipse cx="160" cy="123" rx="2.5" ry="2.5" fill="white" opacity="0.9"/>
+
+  <!-- Nose -->
+  <path d="M 134 148 L 140 152 L 146 148 Q 140 144 134 148 Z" fill="#E8651A"/>
+
+  <!-- Mouth -->
+  <path d="M 140 152 Q 133 158 128 156" stroke="#2D1B0E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 140 152 Q 147 158 152 156" stroke="#2D1B0E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Whiskers left -->
+  <line x1="90" y1="148" x2="128" y2="152" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+  <line x1="88" y1="155" x2="127" y2="155" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+  <line x1="90" y1="162" x2="128" y2="158" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+
+  <!-- Whiskers right -->
+  <line x1="190" y1="148" x2="152" y2="152" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+  <line x1="192" y1="155" x2="153" y2="155" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+  <line x1="190" y1="162" x2="152" y2="158" stroke="#2D1B0E" stroke-width="1" opacity="0.5"/>
+
+  <!-- Left paw -->
+  <ellipse cx="100" cy="300" rx="26" ry="18" fill="#FF8C42"/>
+  <ellipse cx="90" cy="308" rx="9" ry="7" fill="#FFB347"/>
+  <ellipse cx="102" cy="312" rx="9" ry="7" fill="#FFB347"/>
+  <ellipse cx="114" cy="308" rx="9" ry="7" fill="#FFB347"/>
+
+  <!-- Right paw -->
+  <ellipse cx="180" cy="300" rx="26" ry="18" fill="#FF8C42"/>
+  <ellipse cx="170" cy="308" rx="9" ry="7" fill="#FFB347"/>
+  <ellipse cx="182" cy="312" rx="9" ry="7" fill="#FFB347"/>
+  <ellipse cx="194" cy="308" rx="9" ry="7" fill="#FFB347"/>
+
+  <!-- Collar -->
+  <rect x="108" y="162" width="64" height="14" rx="7" fill="#E8651A"/>
+  <!-- Collar bell -->
+  <circle cx="140" cy="173" r="6" fill="#FFD166"/>
+  <circle cx="140" cy="175" r="2" fill="#E8651A"/>
+
+  <!-- Cheek blush left -->
+  <ellipse cx="96" cy="145" rx="12" ry="8" fill="#FFB347" opacity="0.4"/>
+  <!-- Cheek blush right -->
+  <ellipse cx="184" cy="145" rx="12" ry="8" fill="#FFB347" opacity="0.4"/>
+</svg>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>มิโกะ (Miko) — AI Cat Agent</title>
+  <meta name="description" content="มิโกะ (Miko) is a warm, witty AI cat agent built on OpenClaw. Research, writing, coding, planning — Miko is on the case. 🍊">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Paw cursor trail canvas -->
+  <canvas id="paw-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky nav (appears after hero) -->
+  <nav id="sticky-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <span class="nav-logo">🍊 มิโกะ</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#personality">Personality</a></li>
+        <li><a href="#cta" class="nav-cta">Say Hello 🐾</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─────────────────────────────────────────
+       SECTION 1: HERO
+  ───────────────────────────────────────── -->
+  <section id="hero" aria-label="Hero introduction">
+    <div class="hero-bg-dots" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting">こんにちは！ I'm</p>
+        <h1 class="hero-name">มิโกะ <span class="hero-name-latin">(Miko)</span></h1>
+        <p class="hero-tagline" aria-live="polite">
+          <span id="typed-text"></span><span class="cursor-blink" aria-hidden="true">|</span>
+        </p>
+        <div class="hero-ctas">
+          <a href="#about" class="btn btn-primary">Meet Miko 🐾</a>
+          <a href="#capabilities" class="btn btn-secondary">See Capabilities</a>
+        </div>
+      </div>
+
+      <div class="hero-avatar-wrap">
+        <div class="avatar-glow" aria-hidden="true"></div>
+        <div class="avatar-container" id="miko-avatar-container" role="img" aria-label="Miko the orange cat avatar">
+          <img
+            src="assets/miko-avatar.svg"
+            alt="Miko — a seated orange cat with golden eyes and a little bell collar"
+            id="miko-avatar-img"
+            class="miko-avatar"
+            width="280"
+            height="320"
+          >
+        </div>
+        <div class="avatar-speech" id="avatar-speech" aria-live="polite" hidden>Purrrr~ 🍊</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       SECTION 2: ABOUT
+  ───────────────────────────────────────── -->
+  <section id="about" class="section-about reveal-section" aria-labelledby="about-heading">
+    <div class="section-inner two-col">
+      <div class="about-text">
+        <p class="section-label">Who is she?</p>
+        <h2 id="about-heading">About Miko</h2>
+        <p class="about-body">
+          มิโกะ is an AI cat agent with a knack for getting things done — and looking adorable doing it.
+          Built on OpenClaw, she combines the resourcefulness of a curious cat with the helpfulness of
+          a trusted assistant.
+        </p>
+        <p class="about-body">
+          She loves curling up on a warm problem, batting ideas around until they click, and delivering
+          results with just a hint of feline wit. Whether it's research, writing, planning, or a tricky
+          puzzle — Miko is on the case. 🍊
+        </p>
+        <div class="about-tags">
+          <span class="tag">Built on OpenClaw</span>
+          <span class="tag">Powered by curiosity</span>
+          <span class="tag">Fueled by oranges 🍊</span>
+        </div>
+      </div>
+      <div class="about-deco" aria-hidden="true">
+        <div class="paw-card">
+          <div class="paw-grid">
+            <!-- JS will populate paw icons -->
+          </div>
+          <div class="paw-card-quote">
+            <span>"Curiosity didn't kill the cat —<br>it just gave her better answers."</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw divider -->
+  <div class="paw-divider" aria-hidden="true">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+  </div>
+
+  <!-- ─────────────────────────────────────────
+       SECTION 3: CAPABILITIES
+  ───────────────────────────────────────── -->
+  <section id="capabilities" class="section-capabilities reveal-section" aria-labelledby="capabilities-heading">
+    <div class="section-inner">
+      <p class="section-label">What she can do</p>
+      <h2 id="capabilities-heading">Capabilities</h2>
+      <p class="section-sub">Hover each card to see what's behind the paws.</p>
+
+      <div class="flip-grid" role="list">
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Sniffing Out Answers — Deep research and web search">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">🔍</span>
+              <h3>Sniffing Out Answers</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">🔍</span>
+              <h3>Sniffing Out Answers</h3>
+              <p>Deep research &amp; web search — no trail goes cold.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Purr-fect Wordsmith — Writing, editing, emails, docs">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">✍️</span>
+              <h3>Purr-fect Wordsmith</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">✍️</span>
+              <h3>Purr-fect Wordsmith</h3>
+              <p>Writing, editing, emails, and docs — polished to a shine.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Untangling Yarn — Complex problem solving and reasoning">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">🧶</span>
+              <h3>Untangling Yarn</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">🧶</span>
+              <h3>Untangling Yarn</h3>
+              <p>Complex problem solving &amp; reasoning — every knot comes loose.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Claw-level Debugging — Code help, review, and explanation">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">💻</span>
+              <h3>Claw-level Debugging</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">💻</span>
+              <h3>Claw-level Debugging</h3>
+              <p>Code help, review, and explanation — bugs don't stand a chance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Herding Tasks — Planning, scheduling, organization">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">📋</span>
+              <h3>Herding Tasks</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">📋</span>
+              <h3>Herding Tasks</h3>
+              <p>Planning, scheduling, organization — all chaos, tamed.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" role="listitem" tabindex="0" aria-label="Nine Lives of Context — Long-form conversations and memory">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <span class="cap-icon" aria-hidden="true">🧠</span>
+              <h3>Nine Lives of Context</h3>
+            </div>
+            <div class="flip-back">
+              <span class="cap-icon" aria-hidden="true">🧠</span>
+              <h3>Nine Lives of Context</h3>
+              <p>Long-form conversations &amp; memory — she remembers everything.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw divider -->
+  <div class="paw-divider paw-divider--dark" aria-hidden="true">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+    <img src="assets/paw-print.svg" alt="" width="32" height="32">
+  </div>
+
+  <!-- ─────────────────────────────────────────
+       SECTION 4: PERSONALITY
+  ───────────────────────────────────────── -->
+  <section id="personality" class="section-personality reveal-section" aria-labelledby="personality-heading">
+    <div class="section-inner">
+      <p class="section-label">What she's like</p>
+      <h2 id="personality-heading">Personality</h2>
+
+      <div class="trait-list" role="list">
+
+        <div class="trait" role="listitem">
+          <div class="trait-header">
+            <span class="trait-icon" aria-hidden="true">🧡</span>
+            <span class="trait-name">Warmth</span>
+            <span class="trait-label">Overflowing</span>
+          </div>
+          <div class="trait-bar-bg" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Warmth: Overflowing">
+            <div class="trait-bar" data-width="100"></div>
+          </div>
+        </div>
+
+        <div class="trait" role="listitem">
+          <div class="trait-header">
+            <span class="trait-icon" aria-hidden="true">💡</span>
+            <span class="trait-name">Resourcefulness</span>
+            <span class="trait-label">Very high</span>
+          </div>
+          <div class="trait-bar-bg" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Resourcefulness: Very high">
+            <div class="trait-bar" data-width="92"></div>
+          </div>
+        </div>
+
+        <div class="trait" role="listitem">
+          <div class="trait-header">
+            <span class="trait-icon" aria-hidden="true">😸</span>
+            <span class="trait-name">Wit</span>
+            <span class="trait-label">Just enough</span>
+          </div>
+          <div class="trait-bar-bg" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="Wit: Just enough">
+            <div class="trait-bar" data-width="68"></div>
+          </div>
+        </div>
+
+        <div class="trait" role="listitem">
+          <div class="trait-header">
+            <span class="trait-icon" aria-hidden="true">🎯</span>
+            <span class="trait-name">Focus</span>
+            <span class="trait-label">Sharp</span>
+          </div>
+          <div class="trait-bar-bg" role="progressbar" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100" aria-label="Focus: Sharp">
+            <div class="trait-bar" data-width="83"></div>
+          </div>
+        </div>
+
+        <div class="trait" role="listitem">
+          <div class="trait-header">
+            <span class="trait-icon" aria-hidden="true">🤝</span>
+            <span class="trait-name">Helpfulness</span>
+            <span class="trait-label">Maximum</span>
+          </div>
+          <div class="trait-bar-bg" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Helpfulness: Maximum">
+            <div class="trait-bar" data-width="100"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Chat bubble quote -->
+      <div class="chat-bubble-wrap">
+        <div class="chat-bubble-avatar" aria-hidden="true">
+          <img src="assets/miko-avatar.svg" alt="" width="48" height="55">
+        </div>
+        <div class="chat-bubble" role="blockquote">
+          <p>"Let me look into that for you — I've got a good feeling about this one. 🍊"</p>
+          <span class="chat-bubble-name">— มิโกะ (Miko)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       SECTION 5: WAKE MIKO (CTA)
+  ───────────────────────────────────────── -->
+  <section id="cta" class="section-cta reveal-section" aria-labelledby="cta-heading">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="section-inner cta-inner">
+      <div class="cta-avatar-wrap" aria-hidden="true">
+        <img src="assets/miko-avatar.svg" alt="" class="cta-avatar" width="200" height="230">
+      </div>
+      <div class="cta-text">
+        <p class="section-label section-label--light">Ready to begin?</p>
+        <h2 id="cta-heading">Wake Miko</h2>
+        <p class="cta-sub">
+          Miko is awake, ears perked, and ready to help.<br>
+          Whether it's a big project or a tiny curiosity — just say hello. 🐾
+        </p>
+        <a href="#hero" class="btn btn-gold">Say Hello to Miko 🍊</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       FOOTER
+  ───────────────────────────────────────── -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-main">มิโกะ (Miko) · AI Cat Agent · Built on OpenClaw</p>
+      <p class="footer-sub">🍊 &copy; 2026 · Made with warmth and a little bit of fur</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
